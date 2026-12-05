@@ -625,7 +625,9 @@
       "58014",
       "58154",
       "58153",
-      "58147"
+      "58147",
+      "58159",
+      "58158"
     ]
   },
   "delta-reign": {
@@ -684,7 +686,7 @@
         "available": true
       }
     },
-    "lastScanAt": "2026-12-04T19:13:26.639Z"
+    "lastScanAt": "2026-12-05T01:53:54.123Z"
   },
   "toyworld-pokemon-stock": {
     "variants": {
@@ -701,7 +703,7 @@
         "available": false
       }
     },
-    "lastScanAt": "2026-12-04T19:14:02.771Z"
+    "lastScanAt": "2026-12-05T01:54:27.618Z"
   },
   "upcoming-tcg-sets": {
     "knownNames": [
@@ -893,6 +895,6 @@
       "McDonald's Collection 2026",
       "Southern Islands Collection"
     ],
-    "lastCheckAt": "2026-11-24T13:34:49.931Z"
+    "lastCheckAt": "2026-12-05T01:54:27.760Z"
   }
 }
