@@ -689,7 +689,7 @@
         "available": true
       }
     },
-    "lastScanAt": "2026-12-05T10:14:05.925Z"
+    "lastScanAt": "2026-12-05T18:49:50.340Z"
   },
   "toyworld-pokemon-stock": {
     "variants": {
@@ -706,7 +706,7 @@
         "available": false
       }
     },
-    "lastScanAt": "2026-12-05T10:14:38.774Z"
+    "lastScanAt": "2026-12-05T18:50:26.744Z"
   },
   "upcoming-tcg-sets": {
     "knownNames": [
@@ -898,6 +898,6 @@
       "McDonald's Collection 2026",
       "Southern Islands Collection"
     ],
-    "lastCheckAt": "2026-12-05T10:14:38.812Z"
+    "lastCheckAt": "2026-12-05T18:50:26.776Z"
   }
 }
