@@ -698,7 +698,8 @@
       "58258",
       "58315",
       "58314",
-      "58313"
+      "58313",
+      "58320"
     ]
   },
   "delta-reign": {
@@ -769,7 +770,7 @@
         "available": true
       }
     },
-    "lastScanAt": "2026-12-18T02:47:58.647Z"
+    "lastScanAt": "2026-12-18T08:55:31.061Z"
   },
   "toyworld-pokemon-stock": {
     "variants": {
@@ -786,7 +787,7 @@
         "available": false
       }
     },
-    "lastScanAt": "2026-12-18T02:48:37.075Z"
+    "lastScanAt": "2026-12-18T08:56:06.633Z"
   },
   "upcoming-tcg-sets": {
     "knownNames": [
