@@ -776,7 +776,7 @@
         "available": true
       }
     },
-    "lastScanAt": "2026-12-18T23:40:49.193Z"
+    "lastScanAt": "2026-12-19T02:43:26.911Z"
   },
   "toyworld-pokemon-stock": {
     "variants": {
@@ -793,7 +793,7 @@
         "available": false
       }
     },
-    "lastScanAt": "2026-12-18T23:41:25.081Z"
+    "lastScanAt": "2026-12-19T02:44:01.557Z"
   },
   "upcoming-tcg-sets": {
     "knownNames": [
@@ -983,8 +983,9 @@
       "Expedition",
       "Mega Evolution—Flowing Fists",
       "McDonald's Collection 2026",
-      "Southern Islands Collection"
+      "Southern Islands Collection",
+      "Play! Pokémon Prize Pack Series Ten"
     ],
-    "lastCheckAt": "2026-12-17T09:14:58.523Z"
+    "lastCheckAt": "2026-12-19T02:44:01.691Z"
   }
 }
