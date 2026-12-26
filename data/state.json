@@ -744,7 +744,8 @@
       "58411",
       "58410",
       "58418",
-      "58415"
+      "58415",
+      "58423"
     ]
   },
   "delta-reign": {
@@ -815,7 +816,7 @@
         "available": true
       }
     },
-    "lastScanAt": "2026-12-26T06:14:54.778Z"
+    "lastScanAt": "2026-12-26T13:27:27.251Z"
   },
   "toyworld-pokemon-stock": {
     "variants": {
@@ -832,7 +833,7 @@
         "available": false
       }
     },
-    "lastScanAt": "2026-12-26T06:15:35.122Z"
+    "lastScanAt": "2026-12-26T13:28:01.912Z"
   },
   "upcoming-tcg-sets": {
     "knownNames": [
@@ -1025,6 +1026,6 @@
       "Southern Islands Collection",
       "Play! Pokémon Prize Pack Series Ten"
     ],
-    "lastCheckAt": "2026-12-25T14:44:19.985Z"
+    "lastCheckAt": "2026-12-26T13:28:02.049Z"
   }
 }
