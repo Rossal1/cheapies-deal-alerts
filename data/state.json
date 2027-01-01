@@ -819,7 +819,7 @@
         "available": true
       },
       "40430257307849": {
-        "available": true
+        "available": false
       },
       "40430257209545": {
         "available": true
@@ -840,7 +840,7 @@
         "available": true
       }
     },
-    "lastScanAt": "2027-01-01T11:34:42.469Z"
+    "lastScanAt": "2027-01-01T19:01:24.996Z"
   },
   "toyworld-pokemon-stock": {
     "variants": {
@@ -857,7 +857,7 @@
         "available": true
       }
     },
-    "lastScanAt": "2027-01-01T11:35:21.740Z"
+    "lastScanAt": "2027-01-01T19:02:04.845Z"
   },
   "upcoming-tcg-sets": {
     "knownNames": [
